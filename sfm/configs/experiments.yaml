@@ -1,0 +1,172 @@
+# Reproducible experiment definitions for scripts/run_experiments.py.
+# Every experiment uses at least three algorithm seeds (see `seeds` below).
+base_config: configs/templeRing.yaml
+seeds: [0, 1, 2]
+workers: 8
+
+dataset:
+  source: data/templeRing
+  par: data/templeRing/templeR_par.txt
+  metadata:
+    source: "templeRing (Middlebury multi-view dataset)"
+    motion_type: "camera orbit around object on a gantry (translation + rotation)"
+    lighting: "static studio lighting (Middlebury dataset)"
+    texture: "rich plaster-temple texture"
+
+# Derived proxy for failure cases: 12 consecutive angular views selected from
+# templeRing. The team did not record its own videos; these are clearly labelled
+# derived/synthetic proxies in metrics, CSV tables and documentation.
+failure_dataset:
+  source: data/templeRing
+  par: data/templeRing/templeR_par.txt
+  # Ordered by actual camera azimuth from the ground-truth par file.
+  image_names:
+    - templeR0041.png  # azimuth  68.3 deg
+    - templeR0040.png  # azimuth  75.9 deg
+    - templeR0006.png  # azimuth  79.9 deg
+    - templeR0007.png  # azimuth  87.4 deg
+    - templeR0008.png  # azimuth  94.7 deg
+    - templeR0009.png  # azimuth 102.0 deg
+    - templeR0010.png  # azimuth 109.2 deg
+    - templeR0011.png  # azimuth 116.4 deg
+    - templeR0012.png  # azimuth 123.5 deg
+    - templeR0039.png  # azimuth 133.7 deg
+    - templeR0038.png  # azimuth 140.7 deg
+    - templeR0037.png  # azimuth 147.7 deg
+  base_image: templeR0007.png
+  transform_seed: 2026
+  n_synthetic_views: 12
+
+experiments:
+  sift_vs_orb:
+    dataset: temple
+    settings:
+      - name: sift
+        overrides:
+          features:
+            detector: sift
+      - name: orb
+        overrides:
+          features:
+            detector: orb
+
+  ba_modes:
+    dataset: temple
+    settings:
+      - name: no_ba
+        overrides:
+          bundle_adjustment:
+            mode: none
+      - name: final_ba_only
+        overrides:
+          bundle_adjustment:
+            mode: final
+      - name: local_plus_global_ba
+        overrides:
+          bundle_adjustment:
+            mode: full
+
+  ratio_test:
+    dataset: temple
+    settings:
+      - name: ratio_0.60
+        overrides:
+          matching:
+            ratio: 0.60
+      - name: ratio_0.75
+        overrides:
+          matching:
+            ratio: 0.75
+      - name: ratio_0.90
+        overrides:
+          matching:
+            ratio: 0.90
+
+  ransac_threshold:
+    dataset: temple
+    settings:
+      - name: threshold_0.5px
+        overrides:
+          two_view:
+            ransac_threshold_px: 0.5
+      - name: threshold_1.0px
+        overrides:
+          two_view:
+            ransac_threshold_px: 1.0
+      - name: threshold_2.0px
+        overrides:
+          two_view:
+            ransac_threshold_px: 2.0
+      - name: threshold_4.0px
+        overrides:
+          two_view:
+            ransac_threshold_px: 4.0
+
+  failure_cases:
+    dataset: failure
+    settings:
+      - name: blur
+        kind: blur
+        params:
+          sigma: 5.0
+        metadata:
+          motion_type: "same camera arc as subset (templeRing gantry)"
+          lighting: "unchanged studio lighting"
+          texture: "same scene after Gaussian blur"
+          provenance: "derived proxy: Gaussian blur applied to 12 templeRing views (no team video)"
+      - name: weak_texture
+        kind: weak_texture
+        params:
+          scale: 0.25
+          blur_sigma: 2.0
+          contrast: 0.35
+        metadata:
+          motion_type: "same camera arc as subset (templeRing gantry)"
+          lighting: "unchanged studio lighting"
+          texture: "severely degraded texture (downsample/upsample + blur + low contrast)"
+          provenance: "derived proxy: texture degradation on 12 templeRing views (no team video)"
+      - name: flat_wall
+        kind: flat_wall
+        uses_gt: false
+        params:
+          zoom: 1.4
+          tx: 0.25
+          ty: 0.05
+          plane_distance: 5.0
+        metadata:
+          motion_type: "pure translation parallel to a planar textured wall"
+          lighting: "synthetic texture sampled from one templeRing image"
+          texture: "planar wall with rich texture"
+          provenance: "synthetic planar-scene proxy: homography warps of one templeRing image (no team video)"
+      - name: pure_rotation
+        kind: pure_rotation
+        uses_gt: false
+        params:
+          zoom: 1.5
+          yaw_deg: 3.0
+          pitch_deg: 0.0
+        metadata:
+          motion_type: "pure camera rotation about optical centre (zero baseline)"
+          lighting: "synthetic texture sampled from one templeRing image"
+          texture: "static 3D scene observed with only rotation"
+          provenance: "synthetic pure-rotation proxy: homography warps of one templeRing image (no team video)"
+      - name: poor_light
+        kind: poor_light
+        params:
+          gain: 0.30
+          noise_sigma: 5.0
+        metadata:
+          motion_type: "same camera arc as subset (templeRing gantry)"
+          lighting: "very dark, low SNR (gain 0.30 + Gaussian noise sigma 5)"
+          texture: "same scene but mostly lost in darkness/noise"
+          provenance: "derived proxy: underexposure + sensor noise on 12 templeRing views (no team video)"
+      - name: moving_object
+        kind: moving_object
+        params:
+          patch_size: 220
+          contrast: 1.0
+        metadata:
+          motion_type: "static camera arc plus moving textured foreground patch"
+          lighting: "unchanged studio lighting"
+          texture: "static temple scene plus random high-texture moving patch"
+          provenance: "derived proxy: synthetic moving textured patch over 12 templeRing views (no team video)"

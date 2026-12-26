@@ -1,0 +1,582 @@
+INFO __main__: Loaded 47 images, K=[[1520.40, 0.0000, 302.32], [0.0000, 1525.90, 246.87], [0.0000, 0.0000, 1.00]]
+INFO sfm.pipeline: Starting SfM on 47 images, detector=sift, ba_mode=full, seed=0
+INFO sfm.features: Detected features: total=40849, min=597, median=875, max=1000
+INFO sfm.matching: Matched 1081 image pairs: total=67242, mean=62.2 matches/pair (12.23s)
+INFO sfm.pipeline: Geometric verification: pairs 270/1081 kept, matches 67242 -> 50856 (22.21s)
+INFO sfm.pipeline: Tracks: {'n_tracks': 6888, 'mean_track_length': 4.4504936120789775, 'median_track_length': 3.0, 'max_track_length': 19}
+INFO sfm.pipeline: Initial pair: images 43 & 44, inliers=562/562 (100.0%), median angle=8.22 deg, homography ratio=0.73
+INFO sfm.pipeline: Two-view triangulation added 569 points
+WARNING sfm.pnp: DLT PnP skipped 1 nearly-planar minimal samples (input planar=False, ratio=0.25791).
+INFO sfm.pipeline: Registered image 45 (templeR0046.png): inliers=390/400, iterations=213, err=0.79 px
+INFO sfm.bundle: BA: cams=2 points=798 obs=1996 mean err 0.850 -> 0.243 px (nfev=60, 0.28s)
+WARNING sfm.pnp: DLT PnP skipped 8 nearly-planar minimal samples (input planar=False, ratio=0.16605).
+INFO sfm.pipeline: Registered image 46 (templeR0047.png): inliers=468/477, iterations=677, err=0.49 px
+INFO sfm.bundle: BA: cams=3 points=964 obs=2802 mean err 0.270 -> 0.227 px (nfev=60, 0.37s)
+WARNING sfm.pnp: DLT PnP skipped 12 nearly-planar minimal samples (input planar=False, ratio=0.13717).
+INFO sfm.pipeline: Registered image 31 (templeR0032.png): inliers=589/595, iterations=934, err=0.38 px
+INFO sfm.bundle: BA: cams=4 points=1163 obs=3790 mean err 0.227 -> 0.202 px (nfev=60, 0.48s)
+WARNING sfm.pnp: DLT PnP skipped 6 nearly-planar minimal samples (input planar=False, ratio=0.14818).
+INFO sfm.pipeline: Registered image 32 (templeR0033.png): inliers=626/634, iterations=524, err=0.49 px
+INFO sfm.bundle: BA: cams=5 points=1303 obs=4704 mean err 0.267 -> 0.250 px (nfev=60, 0.55s)
+WARNING sfm.pnp: DLT PnP skipped 19 nearly-planar minimal samples (input planar=False, ratio=0.12023).
+INFO sfm.pipeline: Registered image 33 (templeR0034.png): inliers=609/620, iterations=1743, err=0.64 px
+INFO sfm.bundle: BA: cams=5 points=1255 obs=5224 mean err 0.324 -> 0.286 px (nfev=60, 0.92s)
+INFO sfm.bundle: BA: cams=6 points=1388 obs=5480 mean err 0.259 -> 0.256 px (nfev=60, 1.01s)
+WARNING sfm.pnp: DLT PnP skipped 9 nearly-planar minimal samples (input planar=False, ratio=0.12800).
+INFO sfm.pipeline: Registered image 34 (templeR0035.png): inliers=551/563, iterations=752, err=0.63 px
+INFO sfm.bundle: BA: cams=5 points=1251 obs=5717 mean err 0.343 -> 0.326 px (nfev=60, 0.92s)
+WARNING sfm.pnp: DLT PnP skipped 4 nearly-planar minimal samples (input planar=False, ratio=0.12360).
+INFO sfm.pipeline: Registered image 35 (templeR0036.png): inliers=495/515, iterations=238, err=0.57 px
+INFO sfm.bundle: BA: cams=5 points=1324 obs=6299 mean err 0.330 -> 0.314 px (nfev=60, 1.06s)
+WARNING sfm.pnp: DLT PnP skipped 1 nearly-planar minimal samples (input planar=False, ratio=0.15983).
+INFO sfm.pipeline: Registered image 36 (templeR0037.png): inliers=503/522, iterations=122, err=0.54 px
+INFO sfm.bundle: BA: cams=5 points=1300 obs=6622 mean err 0.402 -> 0.379 px (nfev=60, 1.10s)
+WARNING sfm.pnp: DLT PnP skipped 6 nearly-planar minimal samples (input planar=False, ratio=0.13429).
+INFO sfm.pipeline: Registered image 37 (templeR0038.png): inliers=450/460, iterations=960, err=0.56 px
+INFO sfm.bundle: BA: cams=5 points=1281 obs=6780 mean err 0.364 -> 0.351 px (nfev=60, 1.19s)
+WARNING sfm.pnp: DLT PnP skipped 12 nearly-planar minimal samples (input planar=False, ratio=0.28682).
+INFO sfm.pipeline: Registered image 42 (templeR0043.png): inliers=432/445, iterations=2000, err=0.66 px
+INFO sfm.bundle: BA: cams=5 points=1505 obs=7722 mean err 0.401 -> 0.392 px (nfev=60, 1.13s)
+INFO sfm.bundle: BA: cams=11 points=1977 obs=9090 mean err 0.319 -> 0.319 px (nfev=60, 1.81s)
+WARNING sfm.pnp: DLT PnP skipped 3 nearly-planar minimal samples (input planar=False, ratio=0.13495).
+INFO sfm.pipeline: Registered image 38 (templeR0039.png): inliers=405/412, iterations=374, err=0.55 px
+INFO sfm.bundle: BA: cams=5 points=1496 obs=7874 mean err 0.353 -> 0.347 px (nfev=60, 1.31s)
+WARNING sfm.pnp: DLT PnP skipped 5 nearly-planar minimal samples (input planar=False, ratio=0.28381).
+INFO sfm.pipeline: Registered image 41 (templeR0042.png): inliers=391/403, iterations=2000, err=0.65 px
+INFO sfm.bundle: BA: cams=5 points=1567 obs=8131 mean err 0.415 -> 0.405 px (nfev=60, 1.39s)
+WARNING sfm.pnp: DLT PnP skipped 4 nearly-planar minimal samples (input planar=False, ratio=0.30873).
+INFO sfm.pipeline: Registered image 12 (templeR0013.png): inliers=442/445, iterations=1578, err=0.52 px
+INFO sfm.bundle: BA: cams=5 points=1610 obs=8250 mean err 0.346 -> 0.341 px (nfev=60, 1.40s)
+INFO sfm.pipeline: Registered image 13 (templeR0014.png): inliers=369/377, iterations=622, err=0.58 px
+INFO sfm.bundle: BA: cams=5 points=1547 obs=8058 mean err 0.394 -> 0.387 px (nfev=60, 1.23s)
+WARNING sfm.pnp: DLT PnP skipped 3 nearly-planar minimal samples (input planar=False, ratio=0.31642).
+INFO sfm.pipeline: Registered image 14 (templeR0015.png): inliers=314/323, iterations=2000, err=0.57 px
+INFO sfm.bundle: BA: cams=5 points=1531 obs=7915 mean err 0.403 -> 0.395 px (nfev=60, 1.24s)
+INFO sfm.bundle: BA: cams=16 points=2705 obs=12475 mean err 0.326 -> 0.325 px (nfev=60, 2.42s)
+WARNING sfm.pnp: DLT PnP skipped 5 nearly-planar minimal samples (input planar=False, ratio=0.31999).
+INFO sfm.pipeline: Registered image 15 (templeR0016.png): inliers=293/301, iterations=2000, err=0.51 px
+INFO sfm.bundle: BA: cams=5 points=1223 obs=5950 mean err 0.394 -> 0.387 px (nfev=60, 1.09s)
+WARNING sfm.pnp: DLT PnP skipped 24 nearly-planar minimal samples (input planar=False, ratio=0.29600).
+INFO sfm.pipeline: Registered image 16 (templeR0017.png): inliers=302/303, iterations=2000, err=0.46 px
+INFO sfm.bundle: BA: cams=5 points=1212 obs=5727 mean err 0.337 -> 0.332 px (nfev=60, 1.00s)
+WARNING sfm.pnp: DLT PnP skipped 25 nearly-planar minimal samples (input planar=False, ratio=0.20179).
+INFO sfm.pipeline: Registered image 17 (templeR0018.png): inliers=301/307, iterations=2000, err=0.42 px
+INFO sfm.bundle: BA: cams=5 points=1078 obs=4903 mean err 0.471 -> 0.464 px (nfev=60, 0.57s)
+WARNING sfm.pnp: DLT PnP skipped 23 nearly-planar minimal samples (input planar=False, ratio=0.13808).
+INFO sfm.pipeline: Registered image 18 (templeR0019.png): inliers=324/330, iterations=2000, err=0.47 px
+INFO sfm.bundle: BA: cams=5 points=1025 obs=4505 mean err 0.334 -> 0.325 px (nfev=60, 0.54s)
+WARNING sfm.pnp: DLT PnP skipped 2 nearly-planar minimal samples (input planar=False, ratio=0.11939).
+INFO sfm.pipeline: Registered image 19 (templeR0020.png): inliers=339/350, iterations=464, err=0.47 px
+INFO sfm.bundle: BA: cams=5 points=1013 obs=4372 mean err 0.363 -> 0.348 px (nfev=60, 0.52s)
+INFO sfm.bundle: BA: cams=21 points=3385 obs=15386 mean err 0.318 -> 0.317 px (nfev=60, 3.33s)
+WARNING sfm.pnp: DLT PnP skipped 2 nearly-planar minimal samples (input planar=False, ratio=0.13003).
+INFO sfm.pipeline: Registered image 20 (templeR0021.png): inliers=358/371, iterations=116, err=0.46 px
+INFO sfm.bundle: BA: cams=5 points=978 obs=4151 mean err 0.386 -> 0.371 px (nfev=60, 0.53s)
+WARNING sfm.pnp: DLT PnP skipped 7 nearly-planar minimal samples (input planar=False, ratio=0.13314).
+INFO sfm.pipeline: Registered image 21 (templeR0022.png): inliers=365/372, iterations=355, err=0.48 px
+INFO sfm.bundle: BA: cams=5 points=998 obs=4296 mean err 0.292 -> 0.279 px (nfev=60, 0.54s)
+WARNING sfm.pnp: DLT PnP skipped 27 nearly-planar minimal samples (input planar=False, ratio=0.12191).
+INFO sfm.pipeline: Registered image 22 (templeR0023.png): inliers=374/379, iterations=2000, err=0.49 px
+INFO sfm.bundle: BA: cams=5 points=1023 obs=4550 mean err 0.299 -> 0.283 px (nfev=60, 0.58s)
+WARNING sfm.pnp: DLT PnP skipped 12 nearly-planar minimal samples (input planar=False, ratio=0.17252).
+INFO sfm.pipeline: Registered image 23 (templeR0024.png): inliers=376/384, iterations=1452, err=0.51 px
+INFO sfm.bundle: BA: cams=5 points=1064 obs=4837 mean err 0.295 -> 0.288 px (nfev=60, 0.49s)
+WARNING sfm.pnp: DLT PnP skipped 2 nearly-planar minimal samples (input planar=False, ratio=0.33069).
+INFO sfm.pipeline: Registered image 24 (templeR0025.png): inliers=361/366, iterations=1519, err=0.52 px
+INFO sfm.bundle: BA: cams=5 points=1136 obs=5164 mean err 0.317 -> 0.312 px (nfev=60, 0.83s)
+INFO sfm.bundle: BA: cams=26 points=4093 obs=18640 mean err 0.317 -> 0.317 px (nfev=60, 3.57s)
+WARNING sfm.pnp: DLT PnP skipped 5 nearly-planar minimal samples (input planar=False, ratio=0.35539).
+INFO sfm.pipeline: Registered image 25 (templeR0026.png): inliers=387/392, iterations=1365, err=0.53 px
+INFO sfm.bundle: BA: cams=5 points=1185 obs=5398 mean err 0.314 -> 0.306 px (nfev=60, 0.90s)
+INFO sfm.pipeline: Registered image 26 (templeR0027.png): inliers=358/361, iterations=732, err=0.54 px
+INFO sfm.bundle: BA: cams=5 points=1212 obs=5543 mean err 0.342 -> 0.334 px (nfev=60, 0.98s)
+INFO sfm.pipeline: Registered image 27 (templeR0028.png): inliers=323/326, iterations=595, err=0.56 px
+INFO sfm.bundle: BA: cams=5 points=1253 obs=5582 mean err 0.345 -> 0.339 px (nfev=60, 1.00s)
+WARNING sfm.pnp: DLT PnP skipped 3 nearly-planar minimal samples (input planar=False, ratio=0.28994).
+INFO sfm.pipeline: Registered image 28 (templeR0029.png): inliers=297/305, iterations=2000, err=0.45 px
+INFO sfm.bundle: BA: cams=5 points=1228 obs=5348 mean err 0.364 -> 0.354 px (nfev=60, 0.87s)
+WARNING sfm.pnp: DLT PnP skipped 1 nearly-planar minimal samples (input planar=False, ratio=0.24846).
+INFO sfm.pipeline: Registered image 29 (templeR0030.png): inliers=293/301, iterations=688, err=0.49 px
+INFO sfm.bundle: BA: cams=5 points=1196 obs=5160 mean err 0.420 -> 0.403 px (nfev=60, 0.96s)
+INFO sfm.bundle: BA: cams=31 points=4860 obs=21823 mean err 0.314 -> 0.314 px (nfev=60, 4.20s)
+INFO sfm.pipeline: Registered image 0 (templeR0001.png): inliers=401/402, iterations=167, err=0.29 px
+INFO sfm.bundle: BA: cams=5 points=1023 obs=4608 mean err 0.279 -> 0.273 px (nfev=60, 0.52s)
+INFO sfm.pipeline: Registered image 30 (templeR0031.png): inliers=366/369, iterations=111, err=0.41 px
+INFO sfm.bundle: BA: cams=5 points=990 obs=4493 mean err 0.270 -> 0.264 px (nfev=60, 0.51s)
+WARNING sfm.pnp: DLT PnP skipped 2 nearly-planar minimal samples (input planar=False, ratio=0.22785).
+INFO sfm.pipeline: Registered image 1 (templeR0002.png): inliers=451/455, iterations=293, err=0.39 px
+INFO sfm.bundle: BA: cams=5 points=953 obs=4374 mean err 0.251 -> 0.244 px (nfev=60, 0.51s)
+INFO sfm.pipeline: Registered image 2 (templeR0003.png): inliers=377/390, iterations=91, err=0.50 px
+INFO sfm.bundle: BA: cams=5 points=902 obs=4491 mean err 0.304 -> 0.287 px (nfev=60, 0.53s)
+INFO sfm.pipeline: Registered image 3 (templeR0004.png): inliers=295/309, iterations=38, err=0.56 px
+INFO sfm.bundle: BA: cams=5 points=991 obs=4922 mean err 0.320 -> 0.302 px (nfev=60, 0.54s)
+INFO sfm.bundle: BA: cams=36 points=5372 obs=24886 mean err 0.312 -> 0.311 px (nfev=60, 4.28s)
+WARNING sfm.pnp: DLT PnP skipped 2 nearly-planar minimal samples (input planar=False, ratio=0.22849).
+INFO sfm.pipeline: Registered image 4 (templeR0005.png): inliers=298/310, iterations=1265, err=0.54 px
+INFO sfm.bundle: BA: cams=5 points=1053 obs=5181 mean err 0.338 -> 0.327 px (nfev=60, 1.09s)
+WARNING sfm.pnp: DLT PnP skipped 1 nearly-planar minimal samples (input planar=False, ratio=0.14628).
+INFO sfm.pipeline: Registered image 11 (templeR0012.png): inliers=253/256, iterations=563, err=0.67 px
+INFO sfm.bundle: BA: cams=5 points=1298 obs=6874 mean err 0.321 -> 0.315 px (nfev=60, 1.22s)
+WARNING sfm.pnp: DLT PnP skipped 8 nearly-planar minimal samples (input planar=False, ratio=0.15074).
+INFO sfm.pipeline: Registered image 10 (templeR0011.png): inliers=189/191, iterations=2000, err=0.67 px
+INFO sfm.bundle: BA: cams=5 points=1245 obs=6412 mean err 0.323 -> 0.321 px (nfev=60, 1.13s)
+WARNING sfm.pnp: DLT PnP skipped 1 nearly-planar minimal samples (input planar=False, ratio=0.19150).
+INFO sfm.pipeline: Registered image 9 (templeR0010.png): inliers=170/171, iterations=656, err=0.51 px
+INFO sfm.bundle: BA: cams=5 points=1210 obs=6033 mean err 0.331 -> 0.328 px (nfev=60, 1.12s)
+WARNING sfm.pnp: DLT PnP skipped 5 nearly-planar minimal samples (input planar=False, ratio=0.26007).
+INFO sfm.pipeline: Registered image 8 (templeR0009.png): inliers=126/127, iterations=1864, err=0.46 px
+INFO sfm.bundle: BA: cams=5 points=1177 obs=5718 mean err 0.331 -> 0.328 px (nfev=60, 1.26s)
+INFO sfm.bundle: BA: cams=41 points=5965 obs=27108 mean err 0.313 -> 0.312 px (nfev=60, 5.88s)
+INFO sfm.pipeline: Registered image 7 (templeR0008.png): inliers=135/136, iterations=121, err=0.48 px
+INFO sfm.bundle: BA: cams=5 points=822 obs=3704 mean err 0.333 -> 0.328 px (nfev=60, 0.43s)
+WARNING sfm.pnp: DLT PnP skipped 2 nearly-planar minimal samples (input planar=False, ratio=0.13740).
+INFO sfm.pipeline: Registered image 6 (templeR0007.png): inliers=154/157, iterations=511, err=0.49 px
+INFO sfm.bundle: BA: cams=5 points=788 obs=3165 mean err 0.320 -> 0.310 px (nfev=60, 0.42s)
+WARNING sfm.pnp: DLT PnP skipped 1 nearly-planar minimal samples (input planar=False, ratio=0.19121).
+INFO sfm.pipeline: Registered image 5 (templeR0006.png): inliers=195/201, iterations=511, err=0.45 px
+INFO sfm.bundle: BA: cams=5 points=751 obs=2752 mean err 0.313 -> 0.304 px (nfev=60, 0.37s)
+INFO sfm.pipeline: Registered image 39 (templeR0040.png): inliers=288/291, iterations=169, err=0.35 px
+INFO sfm.bundle: BA: cams=5 points=852 obs=2869 mean err 0.240 -> 0.226 px (nfev=60, 0.38s)
+WARNING sfm.pnp: DLT PnP skipped 1 nearly-planar minimal samples (input planar=False, ratio=0.20861).
+INFO sfm.pipeline: Registered image 40 (templeR0041.png): inliers=382/386, iterations=453, err=0.45 px
+INFO sfm.bundle: BA: cams=5 points=858 obs=3116 mean err 0.239 -> 0.225 px (nfev=60, 0.44s)
+INFO sfm.bundle: BA: cams=46 points=6646 obs=29632 mean err 0.306 -> 0.305 px (nfev=60, 5.29s)
+INFO sfm.bundle: BA: cams=46 points=6646 obs=29632 mean err 0.305 -> 0.305 px (nfev=60, 5.28s)
+{
+  "success": true,
+  "failure_stage": null,
+  "failure_reason": null,
+  "registered_images": 47,
+  "num_images": 47,
+  "registered_ratio": 1.0,
+  "num_points": 6646,
+  "mean_track_length": 4.4586217273547994,
+  "reprojection_before_ba": {
+    "mean": 0.3052190572818681,
+    "median": 0.17673194934421926,
+    "rmse": 0.6211688438625582,
+    "p95": 0.9019912234291845,
+    "max": 32.215409192364284,
+    "n": 29632
+  },
+  "reprojection_after_ba": {
+    "mean": 0.3049156198796402,
+    "median": 0.17622107741473542,
+    "rmse": 0.6205431048952164,
+    "p95": 0.9017531059586589,
+    "max": 32.212309953250106,
+    "n": 29632
+  },
+  "ransac_inlier_ratio": 0.9807174846280821,
+  "initial_pair": {
+    "first_image_index": 43,
+    "second_image_index": 44,
+    "first_image_name": "templeR0044.png",
+    "second_image_name": "templeR0045.png",
+    "n_inliers": 562,
+    "inlier_ratio": 1.0,
+    "median_angle_deg": 8.219754351081626,
+    "homography_ratio": 0.7348754448398577,
+    "ransac_iterations": 8,
+    "match_count": 562,
+    "selection_stats": {
+      "pairs_tested": 235,
+      "too_few_matches": 35,
+      "fundamental_failed": 0,
+      "too_few_inliers": 36,
+      "cheirality_failed": 0,
+      "homography_rejected": 23,
+      "small_angle_rejected": 0,
+      "accepted_candidates": 176
+    }
+  },
+  "timings": {
+    "features": 1.0278529759998491,
+    "matching": 12.226620473999901,
+    "match_verification": 22.211864207999497,
+    "tracks": 0.10163575200022024,
+    "initial_pair": 6.732705735000309,
+    "triangulation": 0.5614814749997095,
+    "pnp": 5.157228695998128,
+    "local_ba": 36.60036542299895,
+    "outlier_removal": 4.849910345998978,
+    "global_ba": 37.13519835700117,
+    "total": 126.6914553509996
+  },
+  "outputs": {
+    "config": "sfm/results/templeRing_main/config_used.yaml",
+    "points_ply": "sfm/results/templeRing_main/points.ply",
+    "cameras_json": "sfm/results/templeRing_main/cameras.json",
+    "match_visualization": "sfm/results/templeRing_main/match_visualization.png",
+    "reconstruction_3d": "sfm/results/templeRing_main/reconstruction_3d.png",
+    "reprojection_histogram": "sfm/results/templeRing_main/reprojection_histogram.png"
+  },
+  "ground_truth": {
+    "evaluated_cameras": 47,
+    "position_rmse": 0.0058368519844752146,
+    "position_mean": 0.004485288068320489,
+    "position_max": 0.015305280072097315,
+    "rotation_error_mean_deg": 0.5626072340244239,
+    "rotation_error_median_deg": 0.49685624608549933,
+    "rotation_error_max_deg": 1.7683056515533426,
+    "translation_direction_error_mean_deg": 0.4454823987605944,
+    "translation_direction_error_median_deg": 0.30867223715062214,
+    "translation_direction_error_max_deg": 1.576216077316444,
+    "similarity_scale": 0.07980226592128845,
+    "similarity_R": [
+      [
+        -0.06944515898437999,
+        0.8686854826755493,
+        0.490472121615879
+      ],
+      [
+        -0.9950518265469526,
+        -0.02529755477038003,
+        -0.09608275708061323
+      ],
+      [
+        -0.0710579508514478,
+        -0.49471766282535984,
+        0.8661438689440724
+      ]
+    ],
+    "similarity_t": [
+      -0.2526835540897868,
+      0.08658382863644982,
+      -0.5444716846835737
+    ],
+    "per_camera": [
+      {
+        "image": "templeR0001.png",
+        "image_index": 0,
+        "rotation_error_deg": 0.2651279007632561,
+        "position_error": 0.0011859324196882653,
+        "translation_direction_error_deg": 0.0946853539127076
+      },
+      {
+        "image": "templeR0002.png",
+        "image_index": 1,
+        "rotation_error_deg": 0.2752663852821234,
+        "position_error": 0.0013375979708432793,
+        "translation_direction_error_deg": 0.09975600437433965
+      },
+      {
+        "image": "templeR0003.png",
+        "image_index": 2,
+        "rotation_error_deg": 0.16196743020301113,
+        "position_error": 0.0018172891455088842,
+        "translation_direction_error_deg": 0.13656855159886686
+      },
+      {
+        "image": "templeR0004.png",
+        "image_index": 3,
+        "rotation_error_deg": 0.1897055855623139,
+        "position_error": 0.002260607570290117,
+        "translation_direction_error_deg": 0.17865836289211665
+      },
+      {
+        "image": "templeR0005.png",
+        "image_index": 4,
+        "rotation_error_deg": 0.23859548728408547,
+        "position_error": 0.002438890740628337,
+        "translation_direction_error_deg": 0.1850494009413987
+      },
+      {
+        "image": "templeR0006.png",
+        "image_index": 5,
+        "rotation_error_deg": 0.6138851259647162,
+        "position_error": 0.00456437093848975,
+        "translation_direction_error_deg": 0.4108202600103204
+      },
+      {
+        "image": "templeR0007.png",
+        "image_index": 6,
+        "rotation_error_deg": 0.5538445780230459,
+        "position_error": 0.003887707921749591,
+        "translation_direction_error_deg": 0.33923320199315515
+      },
+      {
+        "image": "templeR0008.png",
+        "image_index": 7,
+        "rotation_error_deg": 0.5633574584391308,
+        "position_error": 0.0037826433702514177,
+        "translation_direction_error_deg": 0.32641313087422674
+      },
+      {
+        "image": "templeR0009.png",
+        "image_index": 8,
+        "rotation_error_deg": 0.49685624608549933,
+        "position_error": 0.003090370463350449,
+        "translation_direction_error_deg": 0.2513998246232027
+      },
+      {
+        "image": "templeR0010.png",
+        "image_index": 9,
+        "rotation_error_deg": 0.40804117310979454,
+        "position_error": 0.0024404998108335674,
+        "translation_direction_error_deg": 0.1812102191211723
+      },
+      {
+        "image": "templeR0011.png",
+        "image_index": 10,
+        "rotation_error_deg": 0.3445280567584657,
+        "position_error": 0.0018181199986598388,
+        "translation_direction_error_deg": 0.10372018167007813
+      },
+      {
+        "image": "templeR0012.png",
+        "image_index": 11,
+        "rotation_error_deg": 0.31802242699997635,
+        "position_error": 0.0011513819562064464,
+        "translation_direction_error_deg": 0.011159380497731788
+      },
+      {
+        "image": "templeR0013.png",
+        "image_index": 12,
+        "rotation_error_deg": 0.7460811464371634,
+        "position_error": 0.00690728991414727,
+        "translation_direction_error_deg": 0.7444894810773652
+      },
+      {
+        "image": "templeR0014.png",
+        "image_index": 13,
+        "rotation_error_deg": 0.705252002682295,
+        "position_error": 0.006361078550484589,
+        "translation_direction_error_deg": 0.682594876341084
+      },
+      {
+        "image": "templeR0015.png",
+        "image_index": 14,
+        "rotation_error_deg": 0.7351558854057423,
+        "position_error": 0.006376658643837819,
+        "translation_direction_error_deg": 0.6810980328976048
+      },
+      {
+        "image": "templeR0016.png",
+        "image_index": 15,
+        "rotation_error_deg": 0.6430159126435647,
+        "position_error": 0.005233519042713201,
+        "translation_direction_error_deg": 0.5573840710313513
+      },
+      {
+        "image": "templeR0017.png",
+        "image_index": 16,
+        "rotation_error_deg": 0.5373281767534674,
+        "position_error": 0.003609654331113111,
+        "translation_direction_error_deg": 0.37565436980926437
+      },
+      {
+        "image": "templeR0018.png",
+        "image_index": 17,
+        "rotation_error_deg": 0.7092087427714187,
+        "position_error": 0.004625840914008513,
+        "translation_direction_error_deg": 0.4762949295733735
+      },
+      {
+        "image": "templeR0019.png",
+        "image_index": 18,
+        "rotation_error_deg": 0.7483670891666354,
+        "position_error": 0.004891996038645437,
+        "translation_direction_error_deg": 0.4989172860838182
+      },
+      {
+        "image": "templeR0020.png",
+        "image_index": 19,
+        "rotation_error_deg": 0.4030809050336546,
+        "position_error": 0.0019730513475293815,
+        "translation_direction_error_deg": 0.19573557002438635
+      },
+      {
+        "image": "templeR0021.png",
+        "image_index": 20,
+        "rotation_error_deg": 0.19628019417149323,
+        "position_error": 0.0010115962241387063,
+        "translation_direction_error_deg": 0.10577118165546583
+      },
+      {
+        "image": "templeR0022.png",
+        "image_index": 21,
+        "rotation_error_deg": 0.130643568071492,
+        "position_error": 0.001990655699348929,
+        "translation_direction_error_deg": 0.2105428745853754
+      },
+      {
+        "image": "templeR0023.png",
+        "image_index": 22,
+        "rotation_error_deg": 0.17206343208511105,
+        "position_error": 0.0019342284387851303,
+        "translation_direction_error_deg": 0.203084727882551
+      },
+      {
+        "image": "templeR0024.png",
+        "image_index": 23,
+        "rotation_error_deg": 0.20525782908932563,
+        "position_error": 0.001422636118669783,
+        "translation_direction_error_deg": 0.1482457534541748
+      },
+      {
+        "image": "templeR0025.png",
+        "image_index": 24,
+        "rotation_error_deg": 0.1762341406474946,
+        "position_error": 0.0013018146526459836,
+        "translation_direction_error_deg": 0.13334349814344776
+      },
+      {
+        "image": "templeR0026.png",
+        "image_index": 25,
+        "rotation_error_deg": 0.18527898811943974,
+        "position_error": 0.001267154312892897,
+        "translation_direction_error_deg": 0.1250061841508245
+      },
+      {
+        "image": "templeR0027.png",
+        "image_index": 26,
+        "rotation_error_deg": 0.20489036222328924,
+        "position_error": 0.0011925985086579914,
+        "translation_direction_error_deg": 0.11360972330628562
+      },
+      {
+        "image": "templeR0028.png",
+        "image_index": 27,
+        "rotation_error_deg": 0.2681584464761486,
+        "position_error": 0.0013551808259744656,
+        "translation_direction_error_deg": 0.1280929127758894
+      },
+      {
+        "image": "templeR0029.png",
+        "image_index": 28,
+        "rotation_error_deg": 0.22256140863708826,
+        "position_error": 0.001354222109767287,
+        "translation_direction_error_deg": 0.12126151098700189
+      },
+      {
+        "image": "templeR0030.png",
+        "image_index": 29,
+        "rotation_error_deg": 0.20097465880945536,
+        "position_error": 0.001360478281879947,
+        "translation_direction_error_deg": 0.11019460580210774
+      },
+      {
+        "image": "templeR0031.png",
+        "image_index": 30,
+        "rotation_error_deg": 0.21111141353967403,
+        "position_error": 0.0014378520487100554,
+        "translation_direction_error_deg": 0.11086041749953247
+      },
+      {
+        "image": "templeR0032.png",
+        "image_index": 31,
+        "rotation_error_deg": 1.650080753412196,
+        "position_error": 0.014424044564738682,
+        "translation_direction_error_deg": 1.488602971163919
+      },
+      {
+        "image": "templeR0033.png",
+        "image_index": 32,
+        "rotation_error_deg": 1.7683056515533426,
+        "position_error": 0.015305280072097315,
+        "translation_direction_error_deg": 1.576216077316444
+      },
+      {
+        "image": "templeR0034.png",
+        "image_index": 33,
+        "rotation_error_deg": 1.513687289328668,
+        "position_error": 0.01275998723595983,
+        "translation_direction_error_deg": 1.310218244812576
+      },
+      {
+        "image": "templeR0035.png",
+        "image_index": 34,
+        "rotation_error_deg": 0.9540768075876168,
+        "position_error": 0.007721309150485917,
+        "translation_direction_error_deg": 0.7888131478761552
+      },
+      {
+        "image": "templeR0036.png",
+        "image_index": 35,
+        "rotation_error_deg": 0.6365783319705122,
+        "position_error": 0.004335168259632359,
+        "translation_direction_error_deg": 0.43888335933318723
+      },
+      {
+        "image": "templeR0037.png",
+        "image_index": 36,
+        "rotation_error_deg": 0.48170942771507175,
+        "position_error": 0.003063210877360552,
+        "translation_direction_error_deg": 0.30867223715062214
+      },
+      {
+        "image": "templeR0038.png",
+        "image_index": 37,
+        "rotation_error_deg": 0.4250829740968658,
+        "position_error": 0.0021322020211742895,
+        "translation_direction_error_deg": 0.21166812110727842
+      },
+      {
+        "image": "templeR0039.png",
+        "image_index": 38,
+        "rotation_error_deg": 0.3833982762689524,
+        "position_error": 0.0012749983617978797,
+        "translation_direction_error_deg": 0.12366195690662637
+      },
+      {
+        "image": "templeR0040.png",
+        "image_index": 39,
+        "rotation_error_deg": 0.6213654528263995,
+        "position_error": 0.005340894551694233,
+        "translation_direction_error_deg": 0.5013919653619129
+      },
+      {
+        "image": "templeR0041.png",
+        "image_index": 40,
+        "rotation_error_deg": 0.6918951451887605,
+        "position_error": 0.00627966592083448,
+        "translation_direction_error_deg": 0.5933026231088223
+      },
+      {
+        "image": "templeR0042.png",
+        "image_index": 41,
+        "rotation_error_deg": 0.7777720524595167,
+        "position_error": 0.008196433692029628,
+        "translation_direction_error_deg": 0.8814245486399234
+      },
+      {
+        "image": "templeR0043.png",
+        "image_index": 42,
+        "rotation_error_deg": 0.8815294052396582,
+        "position_error": 0.009171455216552389,
+        "translation_direction_error_deg": 0.985611123613006
+      },
+      {
+        "image": "templeR0044.png",
+        "image_index": 43,
+        "rotation_error_deg": 1.1427150017173007,
+        "position_error": 0.01139141880947194,
+        "translation_direction_error_deg": 1.22063355200924
+      },
+      {
+        "image": "templeR0045.png",
+        "image_index": 44,
+        "rotation_error_deg": 0.6764508636401219,
+        "position_error": 0.006930758526425077,
+        "translation_direction_error_deg": 0.7317304748600665
+      },
+      {
+        "image": "templeR0046.png",
+        "image_index": 45,
+        "rotation_error_deg": 0.5764274251298689,
+        "position_error": 0.004714406441361121,
+        "translation_direction_error_deg": 0.46125382778971263
+      },
+      {
+        "image": "templeR0047.png",
+        "image_index": 46,
+        "rotation_error_deg": 1.4313229837737047,
+        "position_error": 0.012384387198996826,
+        "translation_direction_error_deg": 1.2747326311082292
+      }
+    ]
+  }
+}
+Outputs written to sfm/results/templeRing_main
+Metrics file: sfm/results/templeRing_main/metrics.json

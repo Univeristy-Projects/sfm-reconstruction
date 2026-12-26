@@ -1,0 +1,178 @@
+{
+  "experiment": "failure_cases",
+  "setting": "pure_rotation",
+  "seed": 2,
+  "config": {
+    "seed": 2,
+    "data": {
+      "max_side": 640,
+      "frame_step": 5,
+      "blur_threshold": 30.0,
+      "motion_threshold": 0.8,
+      "undistort": true,
+      "focal_length": null,
+      "focal_length_factor": 1.2
+    },
+    "features": {
+      "detector": "sift",
+      "max_features": 2000,
+      "sift_contrast_threshold": 0.04,
+      "sift_edge_threshold": 10.0,
+      "sift_sigma": 1.6,
+      "orb_scale_factor": 1.2,
+      "orb_nlevels": 8,
+      "orb_edge_threshold": 31,
+      "orb_fast_threshold": 20
+    },
+    "matching": {
+      "ratio": 0.75,
+      "cross_check": true,
+      "window": 3,
+      "exhaustive": true,
+      "geometric_verification": true,
+      "verification_min_matches": 15,
+      "verification_max_iters": 500
+    },
+    "two_view": {
+      "ransac_threshold_px": 1.0,
+      "ransac_confidence": 0.999,
+      "ransac_max_iters": 2000,
+      "min_matches": 30,
+      "homography_threshold_px": 4.0,
+      "homography_confidence": 0.999,
+      "homography_max_iters": 2000
+    },
+    "initial_pair": {
+      "min_inliers": 50,
+      "min_median_angle_deg": 5.0,
+      "max_homography_inlier_ratio": 0.75
+    },
+    "triangulation": {
+      "max_reproj_error_px": 4.0,
+      "min_angle_deg": 2.0
+    },
+    "pnp": {
+      "min_inliers": 30,
+      "reproj_threshold_px": 4.0,
+      "ransac_confidence": 0.999,
+      "ransac_max_iters": 2000,
+      "planar_singular_ratio": 0.01
+    },
+    "bundle_adjustment": {
+      "enabled": true,
+      "mode": "full",
+      "local_window": 5,
+      "global_every": 5,
+      "max_nfev": 60,
+      "loss": "huber",
+      "huber_f_scale": 1.0,
+      "outlier_reproj_px": 4.0,
+      "min_observations": 2
+    },
+    "metrics": {
+      "target_registered_ratio": 0.9
+    },
+    "output": {
+      "dir": "results/templeRing_main"
+    }
+  },
+  "metrics": {
+    "success": false,
+    "failure_stage": "initial_pair",
+    "failure_reason": "No valid initial pair found: {'pairs_tested': 66, 'too_few_matches': 0, 'fundamental_failed': 0, 'too_few_inliers': 0, 'cheirality_failed': 0, 'homography_rejected': 66, 'small_angle_rejected': 0, 'accepted_candidates': 0}",
+    "num_images": 12,
+    "registered_images": 0,
+    "registered_ratio": 0.0,
+    "num_points": 0,
+    "mean_track_length": 0.0,
+    "feature_counts": {
+      "total": 6500,
+      "min": 451,
+      "median": 551.5,
+      "max": 603,
+      "mean": 541.6666666666666
+    },
+    "num_matches_total": 27138,
+    "num_matches_verified": 27011,
+    "match_verification": {
+      "pairs_input": 66,
+      "pairs_kept": 66,
+      "pairs_dropped_too_few": 0,
+      "pairs_dropped_ransac_failed": 0,
+      "matches_before": 27138,
+      "matches_after": 27011
+    },
+    "tracks": {
+      "n_tracks": 776,
+      "mean_track_length": 8.206185567010309,
+      "median_track_length": 9.0,
+      "max_track_length": 12
+    },
+    "reprojection_before_ba": {
+      "mean": 0.0,
+      "median": 0.0,
+      "rmse": 0.0,
+      "p95": 0.0,
+      "max": 0.0,
+      "n": 0
+    },
+    "reprojection_after_ba": {
+      "mean": 0.0,
+      "median": 0.0,
+      "rmse": 0.0,
+      "p95": 0.0,
+      "max": 0.0,
+      "n": 0
+    },
+    "ransac_inlier_ratio": 0.0,
+    "timings": {
+      "features": 1.1044704910000291,
+      "matching": 0.40837766000004194,
+      "match_verification": 0.14646645700031513,
+      "tracks": 0.030299953000394453,
+      "initial_pair": 0.9235917149999295,
+      "total": 2.613284306999958
+    },
+    "initial_pair_error": "No valid initial pair found: {'pairs_tested': 66, 'too_few_matches': 0, 'fundamental_failed': 0, 'too_few_inliers': 0, 'cheirality_failed': 0, 'homography_rejected': 66, 'small_angle_rejected': 0, 'accepted_candidates': 0}",
+    "initial_pair_stats": {
+      "pairs_tested": 66,
+      "too_few_matches": 0,
+      "fundamental_failed": 0,
+      "too_few_inliers": 0,
+      "cheirality_failed": 0,
+      "homography_rejected": 66,
+      "small_angle_rejected": 0,
+      "accepted_candidates": 0
+    },
+    "dataset": {
+      "source": "synthetic_proxy:pure_rotation:warped_templeR0007",
+      "image_count": 12,
+      "resolution": [
+        640,
+        480
+      ],
+      "motion_type": "pure camera rotation about optical centre (zero baseline)",
+      "lighting": "synthetic texture sampled from one templeRing image",
+      "texture": "static 3D scene observed with only rotation",
+      "detector": "sift",
+      "provenance": "synthetic pure-rotation proxy: homography warps of one templeRing image (no team video)",
+      "failure_case": "pure_rotation",
+      "transform_kind": "pure_rotation",
+      "transform_params": {
+        "zoom": 1.5,
+        "yaw_deg": 3.0,
+        "pitch_deg": 0.0
+      },
+      "base_image": "templeR0007.png",
+      "synthetic_views": 12,
+      "preparation_seconds": 0.01667382899995573
+    },
+    "config_summary": {
+      "seed": 2,
+      "detector": "sift",
+      "ratio": 0.75,
+      "ransac_threshold_px": 1.0,
+      "ba_mode": "full"
+    }
+  }
+}

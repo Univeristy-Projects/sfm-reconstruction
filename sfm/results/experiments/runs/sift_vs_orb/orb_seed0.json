@@ -1,0 +1,450 @@
+{
+  "experiment": "sift_vs_orb",
+  "setting": "orb",
+  "seed": 0,
+  "config": {
+    "seed": 0,
+    "data": {
+      "max_side": 640,
+      "frame_step": 5,
+      "blur_threshold": 30.0,
+      "motion_threshold": 0.8,
+      "undistort": true,
+      "focal_length": null,
+      "focal_length_factor": 1.2
+    },
+    "features": {
+      "detector": "orb",
+      "max_features": 2000,
+      "sift_contrast_threshold": 0.04,
+      "sift_edge_threshold": 10.0,
+      "sift_sigma": 1.6,
+      "orb_scale_factor": 1.2,
+      "orb_nlevels": 8,
+      "orb_edge_threshold": 31,
+      "orb_fast_threshold": 20
+    },
+    "matching": {
+      "ratio": 0.75,
+      "cross_check": true,
+      "window": 3,
+      "exhaustive": true,
+      "geometric_verification": true,
+      "verification_min_matches": 15,
+      "verification_max_iters": 500
+    },
+    "two_view": {
+      "ransac_threshold_px": 1.0,
+      "ransac_confidence": 0.999,
+      "ransac_max_iters": 2000,
+      "min_matches": 30,
+      "homography_threshold_px": 4.0,
+      "homography_confidence": 0.999,
+      "homography_max_iters": 2000
+    },
+    "initial_pair": {
+      "min_inliers": 50,
+      "min_median_angle_deg": 5.0,
+      "max_homography_inlier_ratio": 0.75
+    },
+    "triangulation": {
+      "max_reproj_error_px": 4.0,
+      "min_angle_deg": 2.0
+    },
+    "pnp": {
+      "min_inliers": 30,
+      "reproj_threshold_px": 4.0,
+      "ransac_confidence": 0.999,
+      "ransac_max_iters": 2000,
+      "planar_singular_ratio": 0.01
+    },
+    "bundle_adjustment": {
+      "enabled": true,
+      "mode": "full",
+      "local_window": 5,
+      "global_every": 5,
+      "max_nfev": 60,
+      "loss": "huber",
+      "huber_f_scale": 1.0,
+      "outlier_reproj_px": 4.0,
+      "min_observations": 2
+    },
+    "metrics": {
+      "target_registered_ratio": 0.9
+    },
+    "output": {
+      "dir": "results/templeRing_main"
+    }
+  },
+  "metrics": {
+    "success": true,
+    "failure_stage": null,
+    "failure_reason": null,
+    "dataset": {
+      "source": "templeRing (Middlebury multi-view dataset)",
+      "image_count": 47,
+      "resolution": [
+        640,
+        480
+      ],
+      "motion_type": "camera orbit around object on a gantry (translation + rotation)",
+      "lighting": "static studio lighting (Middlebury dataset)",
+      "texture": "rich plaster-temple texture",
+      "detector": "orb",
+      "preparation_seconds": 0.35740943899963895
+    },
+    "config_summary": {
+      "seed": 0,
+      "detector": "orb",
+      "ratio": 0.75,
+      "cross_check": true,
+      "window": 3,
+      "exhaustive": true,
+      "ransac_threshold_px": 1.0,
+      "ba_mode": "full"
+    },
+    "num_images": 47,
+    "registered_images": 2,
+    "unregistered_images": 45,
+    "registered_ratio": 0.0425531914893617,
+    "registered_image_indices": [
+      37,
+      38
+    ],
+    "unregistered_image_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "num_points": 320,
+    "num_matches_total": 61910,
+    "num_matches_verified": 43066,
+    "match_verification": {
+      "pairs_input": 1081,
+      "pairs_kept": 213,
+      "pairs_dropped_too_few": 680,
+      "pairs_dropped_ransac_failed": 188,
+      "matches_before": 61910,
+      "matches_after": 43066
+    },
+    "mean_track_length": 4.171875,
+    "median_track_length": 3.0,
+    "max_track_length": 24,
+    "tracks": {
+      "n_tracks": 13929,
+      "mean_track_length": 3.1768253284514323,
+      "median_track_length": 2.0,
+      "max_track_length": 24
+    },
+    "feature_counts": {
+      "total": 93828,
+      "min": 1963,
+      "median": 2000.0,
+      "max": 2000,
+      "mean": 1996.340425531915
+    },
+    "reprojection_before_ba": {
+      "mean": 2.2032073284703997,
+      "median": 2.0982518926768616,
+      "rmse": 2.5460399348502176,
+      "p95": 3.946709296945282,
+      "max": 4.046488464990915,
+      "n": 640
+    },
+    "reprojection_after_ba": {
+      "mean": 0.3031615822520113,
+      "median": 0.24434509023654583,
+      "rmse": 0.3781192146570886,
+      "p95": 0.7358782920158788,
+      "max": 1.5403091205334913,
+      "n": 640
+    },
+    "reprojection_final": {
+      "mean": 0.3031615822520113,
+      "median": 0.24434509023654583,
+      "rmse": 0.3781192146570886,
+      "p95": 0.7358782920158788,
+      "max": 1.5403091205334913,
+      "n": 640
+    },
+    "ransac_inlier_ratio": 0.0,
+    "initial_pair_ransac_inlier_ratio": 0.9887429643527205,
+    "initial_pair": {
+      "first_image_index": 37,
+      "second_image_index": 38,
+      "first_image_name": "templeR0038.png",
+      "second_image_name": "templeR0039.png",
+      "n_inliers": 527,
+      "inlier_ratio": 0.9887429643527205,
+      "median_angle_deg": 7.725635319159816,
+      "homography_ratio": 0.7438330170777988,
+      "ransac_iterations": 11,
+      "match_count": 533,
+      "selection_stats": {
+        "pairs_tested": 176,
+        "too_few_matches": 37,
+        "fundamental_failed": 0,
+        "too_few_inliers": 32,
+        "cheirality_failed": 0,
+        "homography_rejected": 86,
+        "small_angle_rejected": 10,
+        "accepted_candidates": 48
+      }
+    },
+    "pnp": {
+      "attempts": [
+        {
+          "image_index": 36,
+          "image_name": "templeR0037.png",
+          "n_correspondences": 151,
+          "n_inliers": 28,
+          "inlier_ratio": 0.18543046357615894,
+          "n_iterations": 2000,
+          "planar_rejections": 8,
+          "planar_input": false,
+          "accepted": false,
+          "reason": "inliers 28 < minimum 30",
+          "seconds": 0.2954097220008407
+        },
+        {
+          "image_index": 35,
+          "image_name": "templeR0036.png",
+          "n_correspondences": 114,
+          "n_inliers": 4,
+          "inlier_ratio": 0.03508771929824561,
+          "n_iterations": 2000,
+          "planar_rejections": 5,
+          "planar_input": false,
+          "accepted": false,
+          "reason": "inliers 4 < minimum 30",
+          "seconds": 0.28591222500017466
+        },
+        {
+          "image_index": 34,
+          "image_name": "templeR0035.png",
+          "n_correspondences": 83,
+          "n_inliers": 4,
+          "inlier_ratio": 0.04819277108433735,
+          "n_iterations": 2000,
+          "planar_rejections": 11,
+          "planar_input": false,
+          "accepted": false,
+          "reason": "inliers 4 < minimum 30",
+          "seconds": 0.43159918499986816
+        },
+        {
+          "image_index": 33,
+          "image_name": "templeR0034.png",
+          "n_correspondences": 60,
+          "n_inliers": 0,
+          "inlier_ratio": 0.0,
+          "n_iterations": 2000,
+          "planar_rejections": 39,
+          "planar_input": false,
+          "accepted": false,
+          "reason": "inliers 0 < minimum 30",
+          "seconds": 0.4712915099999009
+        },
+        {
+          "image_index": 11,
+          "image_name": "templeR0012.png",
+          "n_correspondences": 51,
+          "n_inliers": 1,
+          "inlier_ratio": 0.0196078431372549,
+          "n_iterations": 2000,
+          "planar_rejections": 1,
+          "planar_input": false,
+          "accepted": false,
+          "reason": "inliers 1 < minimum 30",
+          "seconds": 0.2842686379999577
+        },
+        {
+          "image_index": 32,
+          "image_name": "templeR0033.png",
+          "n_correspondences": 47,
+          "n_inliers": 0,
+          "inlier_ratio": 0.0,
+          "n_iterations": 2000,
+          "planar_rejections": 48,
+          "planar_input": false,
+          "accepted": false,
+          "reason": "inliers 0 < minimum 30",
+          "seconds": 0.2782953650003037
+        },
+        {
+          "image_index": 31,
+          "image_name": "templeR0032.png",
+          "n_correspondences": 41,
+          "n_inliers": 0,
+          "inlier_ratio": 0.0,
+          "n_iterations": 2000,
+          "planar_rejections": 26,
+          "planar_input": false,
+          "accepted": false,
+          "reason": "inliers 0 < minimum 30",
+          "seconds": 0.27496679599971685
+        },
+        {
+          "image_index": 46,
+          "image_name": "templeR0047.png",
+          "n_correspondences": 37,
+          "n_inliers": 0,
+          "inlier_ratio": 0.0,
+          "n_iterations": 2000,
+          "planar_rejections": 34,
+          "planar_input": false,
+          "accepted": false,
+          "reason": "inliers 0 < minimum 30",
+          "seconds": 0.30347200600044744
+        },
+        {
+          "image_index": 45,
+          "image_name": "templeR0046.png",
+          "n_correspondences": 31,
+          "n_inliers": 0,
+          "inlier_ratio": 0.0,
+          "n_iterations": 2000,
+          "planar_rejections": 38,
+          "planar_input": false,
+          "accepted": false,
+          "reason": "inliers 0 < minimum 30",
+          "seconds": 0.2789721239996652
+        }
+      ],
+      "n_rejected": 9,
+      "n_accepted": 0,
+      "mean_inlier_ratio": 0.0,
+      "total_planar_rejections": 210
+    },
+    "ba": {
+      "mode": "full",
+      "history": [
+        {
+          "step": 1,
+          "scope": "global_final",
+          "n_cameras_optimized": 1,
+          "n_points_optimized": 320,
+          "n_observations": 640,
+          "before": {
+            "mean": 2.2032073284703997,
+            "median": 2.0982518926768616,
+            "rmse": 2.5460399348502176,
+            "p95": 3.946709296945282,
+            "max": 4.046488464990915,
+            "n": 640
+          },
+          "after": {
+            "mean": 0.3031615822520113,
+            "median": 0.24434509023654583,
+            "rmse": 0.3781192146570886,
+            "p95": 0.7358782920158788,
+            "max": 1.5403091205334913,
+            "n": 640
+          },
+          "nfev": 60,
+          "success": false,
+          "outliers_removed": 0,
+          "seconds": 0.2521332189999157
+        }
+      ],
+      "outliers_removed_total": 0,
+      "final_bundle_stats": {
+        "scope": "global",
+        "before": {
+          "mean": 2.2032073284703997,
+          "median": 2.0982518926768616,
+          "rmse": 2.5460399348502176,
+          "p95": 3.946709296945282,
+          "max": 4.046488464990915,
+          "n": 640
+        },
+        "after": {
+          "mean": 0.3031615822520113,
+          "median": 0.24434509023654583,
+          "rmse": 0.3781192146570886,
+          "p95": 0.7358782920158788,
+          "max": 1.5403091205334913,
+          "n": 640
+        },
+        "success": false,
+        "status": 0,
+        "message": "The maximum number of function evaluations is exceeded.",
+        "nfev": 60,
+        "njev": 57,
+        "initial_cost": 45.45066215318057,
+        "optimality": 14100.050523266827,
+        "n_cameras_optimized": 1,
+        "n_points_optimized": 320,
+        "n_observations": 640,
+        "scale_factor_applied": 1.0059924743905189,
+        "seconds": 0.2521332189999157
+      }
+    },
+    "incremental": {
+      "registration_order": [
+        37,
+        38
+      ],
+      "stop_reason": "all remaining candidate images failed PnP inlier check"
+    },
+    "timings": {
+      "features": 2.6246457760007615,
+      "matching": 458.321643063,
+      "match_verification": 18.091966113000126,
+      "tracks": 0.13281859400012763,
+      "initial_pair": 4.657730701999753,
+      "triangulation": 0.05581517700011318,
+      "pnp": 2.9041875710008753,
+      "global_ba": 0.252670522999324,
+      "outlier_removal": 0.004379071999210282,
+      "total": 487.0521131710002
+    },
+    "outputs": {},
+    "ground_truth": {
+      "evaluated_cameras": 2,
+      "error": "Need at least 3 registered cameras with ground truth"
+    }
+  }
+}

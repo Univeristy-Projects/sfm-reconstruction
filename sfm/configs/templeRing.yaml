@@ -1,0 +1,83 @@
+# Default configuration for the incremental SfM pipeline.
+# Every random seed used in the project is derived from `seed` below.
+seed: 0
+
+data:
+  # Resize images so that their longest side is at most max_side pixels.
+  max_side: 640
+  # Video / image preparation.
+  frame_step: 5                # sample every frame_step-th video frame
+  blur_threshold: 30.0         # minimum variance of Laplacian to keep a frame
+  motion_threshold: 0.8        # minimum mean abs difference to last kept frame
+  undistort: true
+  # Approximate intrinsics used only when no calibration file is supplied.
+  # If focal_length is null, focal = focal_length_factor * max(width, height).
+  focal_length: null
+  focal_length_factor: 1.2
+
+features:
+  detector: sift               # sift or orb
+  max_features: 2000
+  # SIFT parameters
+  sift_contrast_threshold: 0.04
+  sift_edge_threshold: 10.0
+  sift_sigma: 1.6
+  # ORB parameters
+  orb_scale_factor: 1.2
+  orb_nlevels: 8
+  orb_edge_threshold: 31
+  orb_fast_threshold: 20
+
+matching:
+  ratio: 0.75                  # Lowe ratio test threshold
+  cross_check: true            # mutual nearest-neighbour check
+  window: 3                    # match each image with the next `window` images
+  exhaustive: true             # filename order is not angular order on templeRing
+  geometric_verification: true # filter each pair's matches with F RANSAC
+  verification_min_matches: 15 # minimum verified matches for an accepted pair
+  verification_max_iters: 500  # RANSAC iteration cap for verification
+
+two_view:
+  ransac_threshold_px: 1.0     # Sampson error threshold (squared distance checked)
+  ransac_confidence: 0.999
+  ransac_max_iters: 2000
+  min_matches: 30
+  # Homography test used to reject planar / pure-rotation pairs.
+  homography_threshold_px: 4.0
+  homography_confidence: 0.999
+  homography_max_iters: 2000
+
+initial_pair:
+  min_inliers: 50
+  min_median_angle_deg: 5.0
+  max_homography_inlier_ratio: 0.75
+
+triangulation:
+  max_reproj_error_px: 4.0
+  min_angle_deg: 2.0
+
+pnp:
+  min_inliers: 30
+  reproj_threshold_px: 4.0
+  ransac_confidence: 0.999
+  ransac_max_iters: 2000
+  # DLT PnP is ill-conditioned when the 3D points are nearly coplanar.
+  planar_singular_ratio: 0.01
+
+bundle_adjustment:
+  enabled: true
+  mode: full                   # full = local+global, final = final only, none
+  local_window: 5              # number of most recent cameras optimised in local BA
+  global_every: 5              # run global BA every N newly registered images
+  max_nfev: 60                 # max function evaluations per least_squares call
+  loss: huber                  # robust loss passed to scipy.optimize.least_squares
+  huber_f_scale: 1.0           # pixels
+  outlier_reproj_px: 4.0       # remove 3D points with mean error above this
+  min_observations: 2
+
+metrics:
+  # Threshold used for "registered images" ratio (fraction of input images).
+  target_registered_ratio: 0.90
+
+output:
+  dir: results/templeRing_main

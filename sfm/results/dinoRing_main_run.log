@@ -1,0 +1,84 @@
+INFO __main__: Loaded 48 images, K=[[3310.40, 0.0000, 316.73], [0.0000, 3325.50, 200.55], [0.0000, 0.0000, 1.00]]
+INFO sfm.pipeline: Starting SfM on 48 images, detector=sift, ba_mode=full, seed=0
+INFO sfm.features: Detected features: total=7252, min=74, median=148, max=221
+INFO sfm.matching: Matched 1128 image pairs: total=16778, mean=14.9 matches/pair (5.63s)
+INFO sfm.pipeline: Geometric verification: pairs 172/1128 kept, matches 16778 -> 8416 (16.69s)
+INFO sfm.pipeline: Tracks: {'n_tracks': 1083, 'mean_track_length': 4.787626962142197, 'median_track_length': 3.0, 'max_track_length': 20}
+INFO sfm.pipeline: Initial pair: images 26 & 28, inliers=105/111 (94.6%), median angle=11.92 deg, homography ratio=0.69
+INFO sfm.pipeline: Two-view triangulation added 1 points
+WARNING sfm.pipeline: Stopping incremental stage: remaining images have too few 2D-3D correspondences (max=1, min_inliers=30)
+INFO sfm.bundle: BA: cams=1 points=1 obs=2 mean err 2.652 -> 1.574 px (nfev=23, 0.05s)
+{
+  "success": true,
+  "failure_stage": null,
+  "failure_reason": null,
+  "registered_images": 2,
+  "num_images": 48,
+  "registered_ratio": 0.041666666666666664,
+  "num_points": 1,
+  "mean_track_length": 12.0,
+  "reprojection_before_ba": {
+    "mean": 2.6517293410879157,
+    "median": 2.6517293410879157,
+    "rmse": 2.6578340807257494,
+    "p95": 2.813763093273684,
+    "max": 2.8317668435165473,
+    "n": 2
+  },
+  "reprojection_after_ba": {
+    "mean": 1.5737893359249897,
+    "median": 1.5737893359249897,
+    "rmse": 1.811916596272215,
+    "p95": 2.381901575134451,
+    "max": 2.4716918239355024,
+    "n": 2
+  },
+  "ransac_inlier_ratio": 0.0,
+  "initial_pair": {
+    "first_image_index": 26,
+    "second_image_index": 28,
+    "first_image_name": "dinoR0027.png",
+    "second_image_name": "dinoR0029.png",
+    "n_inliers": 105,
+    "inlier_ratio": 0.9459459459459459,
+    "median_angle_deg": 11.915451203441112,
+    "homography_ratio": 0.6857142857142857,
+    "ransac_iterations": 31,
+    "match_count": 111,
+    "selection_stats": {
+      "pairs_tested": 103,
+      "too_few_matches": 69,
+      "fundamental_failed": 1,
+      "too_few_inliers": 40,
+      "cheirality_failed": 1,
+      "homography_rejected": 23,
+      "small_angle_rejected": 11,
+      "accepted_candidates": 27
+    }
+  },
+  "timings": {
+    "features": 1.3357226280004397,
+    "matching": 5.627439932000016,
+    "match_verification": 16.690170598000805,
+    "tracks": 0.022424925000450457,
+    "initial_pair": 2.1173798109994095,
+    "triangulation": 0.032930215999840584,
+    "global_ba": 0.046151798000209965,
+    "outlier_removal": 9.580099958839128e-05,
+    "total": 25.873544668999784
+  },
+  "outputs": {
+    "config": "sfm/results/dinoRing_main/config_used.yaml",
+    "points_ply": "sfm/results/dinoRing_main/points.ply",
+    "cameras_json": "sfm/results/dinoRing_main/cameras.json",
+    "match_visualization": "sfm/results/dinoRing_main/match_visualization.png",
+    "reconstruction_3d": "sfm/results/dinoRing_main/reconstruction_3d.png",
+    "reprojection_histogram": "sfm/results/dinoRing_main/reprojection_histogram.png"
+  },
+  "ground_truth": {
+    "evaluated_cameras": 2,
+    "error": "Need at least 3 registered cameras with ground truth"
+  }
+}
+Outputs written to sfm/results/dinoRing_main
+Metrics file: sfm/results/dinoRing_main/metrics.json
